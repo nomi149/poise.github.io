@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LightFodMapDieet</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+  <style>
+    /* page-specific cosmetics only */
+    .section-card {
+      border: 1px solid rgba(0,0,0,.08);
+      border-radius: .75rem;
+      box-shadow: 0 6px 16px rgba(0,0,0,.05);
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top border-bottom nav-elevate">
+  <div class="container py-2 py-lg-0">
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold tracking-1 d-flex align-items-center" href="index.html">
+      <span class="fs-4">FODMAP<span class="text-primary">Guide</span></span>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav links -->
+    <div id="navMain" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item">
+          <a class="nav-link px-lg-3 active" href="index.html">
+            Informatie FODMAP
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-lg-3" href="LightFodMapDieet.html">
+            Light FODMAP Dieet
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-lg-3" href="OntbijtgranenLowFodMap.html">
+            Ontbijtgranen Low FODMAP
+          </a>
+        </li>
+
+        <!-- CTA button (shows on lg and up) -->
+        <li class="nav-item ms-lg-3 d-none d-lg-block">
+          <button class="btn btn-primary btn-sm px-3 rounded-pill lift" data-bs-toggle="modal" data-bs-target="#contactModal">
+            <i class="bi bi-envelope-fill me-1"></i> Contact
+          </button>
+        </li>
+
+        <!-- CTA button as nav-link on mobile -->
+        <!-- <li class="nav-item d-lg-none mt-2">
+          <button class="btn btn-primary w-100 btn-sm lift" data-bs-toggle="modal" data-bs-target="#contactModal">
+            <i class="bi bi-envelope-fill me-1"></i> Contact
+          </button>
+        </li> -->
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <main class="container py-5">
+    <header class="text-center mb-5 reveal">
+      <h1 class="h3 fw-bold mb-1">LightFodMapDieet</h1>
+      <p class="text-muted mb-0">Overzicht</p>
+    </header>
+
+    <!-- Fodmap -->
+    <section class="reveal mb-4">
+      <div class="p-4 section-card">
+        <h2 class="h5 fw-bold mb-2">Fodmap</h2>
+        <p class="mb-0">Wat zijn FODMAPs?</p>
+      </div>
+    </section>
+
+    <!-- Wat zijn FODMAPs? -->
+    <section class="reveal mb-4">
+      <div class="p-4 section-card">
+        <h2 class="h5 fw-bold mb-3">Wat zijn FODMAPs?</h2>
+        <p>FODMAPs zijn koolhydraten die moeilijk verteerbaar zijn en in de darmen kunnen zorgen voor gasvorming, een opgeblazen gevoel, diarree of verstopping. De afkorting staat voor:</p>
+        <ul class="mb-0">
+          <li>•&nbsp;Fermenteerbare</li>
+          <li>•&nbsp;Oligosachariden</li>
+          <li>•&nbsp;Disachariden</li>
+          <li>•&nbsp;Monosachariden</li>
+          <li>•&nbsp;And</li>
+          <li>•&nbsp;Polyolen</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Light FODMAP dieet -->
+    <section class="reveal mb-4">
+      <div class="p-4 section-card">
+        <h2 class="h5 fw-bold mb-2">Light FODMAP dieet</h2>
+        <p class="mb-2">Grootste FODMAP-triggers:</p>
+        <ol class="mb-0">
+          <li>Tarwe &amp; Rogge → (met name in brood, pasta, crackers, koekjes)</li>
+          <li>Zuivel met lactose → (melk, zachte kazen, yoghurt, room, ijs)</li>
+          <li>Uien &amp; Knoflook → (zitten in veel bewerkte producten, zoals sauzen en bouillon)</li>
+          <li>Peulvruchten → (linzen, kikkererwten, (soja)bonen)</li>
+          <li>Bepaalde fruitsoorten → (appels, peren, watermeloen, kersen, pruimen)</li>
+          <li>Bepaalde groenten → (bloemkool, spruitjes, prei, asperges)</li>
+          <li>Sorbitol, Mannitol, Xylitol (polyolen/suikeralcoholen) → (in suikervrije kauwgom, snoep, light frisdrank)</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Image Flex Section -->
+    <section class="reveal mb-5">
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-4 section-card p-4">
+            <!-- Text (optional; remove this <div> if you only want the image) -->
+            <div class="flex-grow-1">
+            <h2 class="h6 fw-bold mb-2 text-primary">Visualisatie van Light FODMAP dieet</h2>
+            <p class="mb-0 text-muted">Een overzichtelijke illustratie van FODMAP-triggers en veilige voedingskeuzes binnen het Light FODMAP dieet.</p>
+            </div>
+
+            <!-- Image -->
+            <div class="flex-shrink-0 text-center">
+                <img 
+                    src="assets/img/light/fodmap_chart.jpg"
+                    alt="Light FODMAP visual"
+                    class="img-fluid rounded shadow-sm"
+                    style="max-width: 420px; cursor: zoom-in;"
+                    data-enlarge
+                >
+            </div>
+        </div>
+    </section>
+
+    <!-- Te vermijden / Toegestaan -->
+<!-- Te vermijden / Toegestaan -->
+<section class="reveal mt-5">
+  <div class="p-3 p-md-4 bg-white rounded-4 shadow-sm">
+    <h2 class="h5 fw-bold mb-3 text-primary">Te vermijden / Toegestaan</h2>
+
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped align-middle mb-0">
+        <thead class="table-primary text-center">
+          <tr>
+            <th scope="col" style="width:20%;">Categorie</th>
+            <th scope="col" style="width:30%;">Te vermijden</th>
+            <th scope="col" style="width:50%;">Toegestaan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Fruit -->
+          <tr>
+            <td><strong>Fruit</strong></td>
+            <td>Appel, peer, mango en gedroogd fruit</td>
+            <td>
+              <strong>Seizoenskalender fruit:</strong><br>
+              Januari – citrusvruchten (citroen, sinaasappel, clementine), kiwi’s<br>
+              Februari – citrusvruchten, kiwi’s<br>
+              Maart – citrusvruchten, kiwi’s<br>
+              April – aardbeien, kiwi’s, sinaasappelen<br>
+              Mei – aardbeien, kersen, watermeloenen<br>
+              Juni – aardbeien, abrikozen, bessen, frambozen, kersen, meloenen, perziken, watermeloenen<br>
+              Juli – abrikozen, aalbessen, aardbeien, druiven, frambozen, perziken, pruimen, watermeloenen<br>
+              Augustus – abrikozen, bramen, frambozen, nectarines, perziken<br>
+              September – aardbeien, blauwe bessen, druiven, meloenen, pruimen<br>
+              Oktober – clementinen, druiven, mandarijnen, pruimen<br>
+              November – citrusvruchten<br>
+              December – citrusvruchten, kiwi’s<br>
+              <a href="https://www.colruyt.be/nl/over-colruyt/aanbod/verse-producten/tips-tricks/seizoenskalender/winter/winterfruit" target="_blank" class="d-block small mt-2">colruyt.be — winterfruit</a>
+              <a href="https://www.voedingscentrum.nl/nl/service/vraag-en-antwoord/gezonde-voeding-en-voedingsstoffen/wat-zijn-seizoensgroenten-en-seizoensfruit.aspx" target="_blank" class="small">voedingscentrum.nl — seizoensfruit</a>
+            </td>
+          </tr>
+
+          <!-- Groenten -->
+          <tr>
+            <td><strong>Groenten</strong></td>
+            <td>Knoflook, ui, artisjok, champignons, bloemkool</td>
+            <td>
+              <strong>Seizoenskalender groenten:</strong><br>
+              Januari – aardpeer, spruiten, rode biet, veldsla, witloof<br>
+              Februari – aardpeer, knolselder, rode kool, witte kool<br>
+              Maart – aardpeer, wortelen, rode biet, pastinaak<br>
+              April – asperge, komkommer, prei, tomaat<br>
+              Mei – andijvie, kropsla, rabarber, radijs<br>
+              Juni – artisjok, spinazie, bloemkool, tomaat<br>
+              Juli – aubergine, courgette, paprika, spitskool, tomaat<br>
+              Augustus – broccoli, maïs, venkel, peultjes<br>
+              September – butternut, rode kool, selder, venkel<br>
+              Oktober – pompoen, spruiten, veldsla, wittekool<br>
+              November – knolselder, pastinaak, spruiten, witloof<br>
+              December – groenkool, schorseneren, wortelen<br>
+              <a href="https://www.colruyt.be/nl/over-colruyt/aanbod/verse-producten/tips-tricks/seizoenskalender/winter/wintergroenten" target="_blank" class="d-block small mt-2">colruyt.be — wintergroenten</a>
+            </td>
+          </tr>
+
+          <!-- Smaakmakers -->
+          <tr>
+            <td><strong>Smaakmakers</strong></td>
+            <td>—</td>
+            <td>
+              Azijnsoorten, chilipeper (matig), dulse vlokken, nori, galangal, gemberwortel, jalapeño, kappertjes, lente-ui (groen deel), wasabi, waterkers, zeste van citroen of sinaasappel.
+            </td>
+          </tr>
+
+          <!-- Check ingrediënten -->
+          <tr>
+            <td><strong>Check ingrediënten</strong></td>
+            <td>—</td>
+            <td>Ketchup, mayonaise, mierikswortel, mosterd — etiketten controleren op FODMAP’s.</td>
+          </tr>
+
+          <!-- Brood en granen -->
+          <tr>
+            <td><strong>Brood en granen</strong></td>
+            <td>Producten op basis van tarwe, rogge, gerst</td>
+            <td>
+              Glutenvrij brood (rijst, maïs, boekweit), speltzuurdesembrood (kleine portie), haver met glutenvrij label, quinoa, rijstvlokken, polenta.
+            </td>
+          </tr>
+
+          <!-- Eiwitbronnen -->
+          <tr>
+            <td><strong>Eiwitbronnen</strong></td>
+            <td>Peulvruchten (kidneybonen, falafel, spliterwten)</td>
+            <td>
+              Eieren, kip, kalkoen, vis (zalm, tonijn, makreel), tofu (geen silken), tempeh, rundvlees, noten en zaden.
+            </td>
+          </tr>
+
+          <!-- Zuivel -->
+          <tr>
+            <td><strong>Zuivel</strong></td>
+            <td>Koemelk, gecondenseerde melk, roomijs, yoghurt</td>
+            <td>
+              Lactosevrije melk/yoghurt, amandel- of macadamiadrank, kokosyoghurt met calcium en vit. B12.
+            </td>
+          </tr>
+
+          <!-- Kaas -->
+          <tr>
+            <td><strong>Kaas</strong></td>
+            <td>Smeltkaas (veel lactose)</td>
+            <td>
+              Harde kazen (0 g lactose → OK), Brusselse kaas, Leerdammer Special Croque Monsieur, geraspte harde kaas.
+            </td>
+          </tr>
+
+          <!-- Suikers en zoetstoffen -->
+          <tr>
+            <td><strong>Suikers en zoetstoffen</strong></td>
+            <td>Honing, high fructose corn syrup, suikervrije kauwgom</td>
+            <td>
+              Maple- / ahorn- / esdoornsiroop, palmsuiker, poeder- of rietsuiker, rijstsiroop.
+            </td>
+          </tr>
+
+          <!-- Dranken -->
+          <tr>
+            <td><strong>Dranken</strong></td>
+            <td>Fruitsap, gezoete frisdranken</td>
+            <td>
+              Water, kokoswater, kruidenthee, groene thee, koffie, 100 % cranberrysap (max 100 ml).
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+    <section class="container my-5">
+      <h2 class="mb-3">Alternatieven</h2>
+      <p class="mb-4">
+      FODMAP ARME VOORBEELDEN: brood(vervangers).
+      </p>
+
+      <div class="row">
+        <!-- Image 1 -->
+        <div class="col-md-3 mb-3">
+          <img src="assets/img/light/img5.jpg" class="img-fluid rounded" alt="Image 5" style="cursor: zoom-in;" data-enlarge>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="col-md-3 mb-3">
+          <img src="assets/img/light/img2.jpg" class="img-fluid rounded" alt="Image 2" style="cursor: zoom-in;" data-enlarge>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="col-md-3 mb-3">
+          <img src="assets/img/light/img3.jpg" class="img-fluid rounded" alt="Image 3" style="cursor: zoom-in;" data-enlarge>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="col-md-3 mb-3">
+          <img src="assets/img/light/img4.jpg" class="img-fluid rounded" alt="Image 4" style="cursor: zoom-in;" data-enlarge>
+        </div>
+
+      </div>
+
+      <div class="row">
+        <!-- Image 1 -->
+        <div class="col-md-4 mb-4">
+        </div>
+
+        <!-- Image 2 -->
+        <div class="col-md-4 mb-4">
+          <img src="assets/img/light/img1.jpg" class="img-fluid rounded" alt="Image 1" style="cursor: zoom-in;" data-enlarge>
+        </div>
+
+      </div>
+
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-top py-4">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+      <small>© 2025 FODMAPGuide</small>
+      <a href="#" class="btn btn-outline-secondary btn-sm back-to-top">
+        <i class="bi bi-arrow-up"></i> Naar boven
+      </a>
+    </div>
+  </footer>
+
+      <div class="modal fade" id="imgModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-dark">
+            <button type="button" class="btn-close btn-close-white ms-auto mt-2 me-2" data-bs-dismiss="modal" aria-label="Sluiten"></button>
+            <div class="ratio ratio-1x1">
+                <img id="imgModalSrc" src="" alt="" style="object-fit: contain;">
+            </div>
+            <div class="p-2 text-center text-white-50 small" id="imgModalCaption"></div>
+            </div>
+        </div>
+    </div>
+
+  <!-- Contact Modal -->
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold"><i class="bi bi-chat-dots-fill me-2"></i>Contact</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Sluiten"></button>
+        </div>
+        <form class="needs-validation" novalidate>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="name" class="form-label">Naam</label>
+              <input type="text" class="form-control" id="name" required>
+              <div class="invalid-feedback">Vul je naam in.</div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">E-mail</label>
+              <input type="email" class="form-control" id="email" required>
+              <div class="invalid-feedback">Vul een geldig e-mailadres in.</div>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Bericht</label>
+              <textarea id="message" rows="4" class="form-control" required></textarea>
+              <div class="invalid-feedback">Schrijf een bericht.</div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-secondary" data-bs-dismiss="modal">Sluiten</button>
+            <button class="btn btn-primary lift" type="submit">Versturen</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+<script>
+(() => {
+  const modalEl = document.getElementById('imgModal');
+  const imgEl = document.getElementById('imgModalSrc');
+  const captionEl = document.getElementById('imgModalCaption');
+  const modal = new bootstrap.Modal(modalEl);
+
+  document.querySelectorAll('[data-enlarge]').forEach(img => {
+    img.addEventListener('click', () => {
+      imgEl.src = img.src;
+      imgEl.alt = img.alt || '';
+      captionEl.textContent = img.alt || '';
+      modal.show();
+    });
+  });
+
+  modalEl.addEventListener('hidden.bs.modal', () => {
+    imgEl.src = '';
+    captionEl.textContent = '';
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ontbijtgranen Low</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+  <style>
+    /* --- Page-specific gallery styles (keeps your global CSS untouched) --- */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .gallery-item {
+      background: #fff;
+      border: 1px solid rgba(0,0,0,.08);
+      border-radius: .75rem;
+      box-shadow: 0 6px 16px rgba(0,0,0,.05);
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease;
+      cursor: zoom-in;
+    }
+    .gallery-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 40px rgba(0,0,0,.12);
+    }
+    .gallery-thumb {
+      /* square thumb; image covers */
+      aspect-ratio: 1 / 1;
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      background: #f8f9fa;
+    }
+    .gallery-thumb img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .35s ease, filter .35s ease;
+    }
+    .gallery-item:hover .gallery-thumb img {
+      transform: scale(1.03);
+      filter: saturate(1.03);
+    }
+    .gallery-caption {
+      padding: .6rem .8rem;
+      font-size: .875rem;
+      color: #6c757d;
+      border-top: 1px solid rgba(0,0,0,.06);
+      text-align: center;
+      user-select: none;
+    }
+    /* Optional group labels */
+    .group-title {
+      margin: 2.25rem 0 1rem;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0d6efd;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top border-bottom nav-elevate">
+  <div class="container py-2 py-lg-0">
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold tracking-1 d-flex align-items-center" href="index.html">
+      <span class="fs-4">FODMAP<span class="text-primary">Guide</span></span>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav links -->
+    <div id="navMain" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item">
+          <a class="nav-link px-lg-3 active" href="index.html">
+            Informatie FODMAP
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-lg-3" href="LightFodMapDieet.html">
+            Light FODMAP Dieet
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-lg-3" href="OntbijtgranenLowFodMap.html">
+            Ontbijtgranen Low FODMAP
+          </a>
+        </li>
+
+        <!-- CTA button (shows on lg and up) -->
+        <li class="nav-item ms-lg-3 d-none d-lg-block">
+          <button class="btn btn-primary btn-sm px-3 rounded-pill lift" data-bs-toggle="modal" data-bs-target="#contactModal">
+            <i class="bi bi-envelope-fill me-1"></i> Contact
+          </button>
+        </li>
+
+        <!-- CTA button as nav-link on mobile -->
+        <!-- <li class="nav-item d-lg-none mt-2">
+          <button class="btn btn-primary w-100 btn-sm lift" data-bs-toggle="modal" data-bs-target="#contactModal">
+            <i class="bi bi-envelope-fill me-1"></i> Contact
+          </button>
+        </li> -->
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <main class="container py-5">
+    <header class="mb-4 text-center reveal">
+      <h1 class="h3 fw-bold mb-1">Ontbijtgranen Low</h1>
+      <p class="text-muted mb-0">Catalogusoverzicht</p>
+    </header>
+
+    <!-- Group 1 -->
+    <div class="group-title reveal">Set 1</div>
+    <section class="gallery reveal">
+      <figure class="gallery-item" title="low_1_1">
+        <div class="gallery-thumb">
+          <img src="assets/img/ontbijtgranen/low_1_1.jpg" alt="low_1_1" loading="lazy" data-enlarge>
+        </div>
+        <figcaption class="gallery-caption">low_1_1</figcaption>
+      </figure>
+
+      <figure class="gallery-item" title="low_1_2">
+        <div class="gallery-thumb">
+          <img src="assets/img/ontbijtgranen/low_1_2.jpg" alt="low_1_2" loading="lazy" data-enlarge>
+        </div>
+        <figcaption class="gallery-caption">low_1_2</figcaption>
+      </figure>
+
+      <figure class="gallery-item" title="low_1_3">
+        <div class="gallery-thumb">
+          <img src="assets/img/ontbijtgranen/low_1_3.jpg" alt="low_1_3" loading="lazy" data-enlarge>
+        </div>
+        <figcaption class="gallery-caption">low_1_3</figcaption>
+      </figure>
+    </section>
+
+    <!-- Group 2 -->
+    <div class="group-title reveal">Set 2</div>
+    <section class="gallery reveal">
+      <figure class="gallery-item" title="low_2_1">
+        <div class="gallery-thumb">
+          <img src="assets/img/ontbijtgranen/low_2_1.jpg" alt="low_2_1" loading="lazy" data-enlarge>
+        </div>
+        <figcaption class="gallery-caption">low_2_1</figcaption>
+      </figure>
+
+      <figure class="gallery-item" title="low_2_2">
+        <div class="gallery-thumb">
+          <img src="assets/img/ontbijtgranen/low_2_2.jpg" alt="low_2_2" loading="lazy" data-enlarge>
+        </div>
+        <figcaption class="gallery-caption">low_2_2</figcaption>
+      </figure>
+    </section>
+
+    <!-- Group 3 -->
+    <div class="group-title reveal">Set 3</div>
+    <section class="gallery reveal">
+      <figure class="gallery-item" title="low_3_1">
+        <div class="gallery-thumb">
+          <img src="assets/img/ontbijtgranen/low_3_1.jpg" alt="low_3_1" loading="lazy" data-enlarge>
+        </div>
+        <figcaption class="gallery-caption">low_3_1</figcaption>
+      </figure>
+
+      <figure class="gallery-item" title="low_3_2">
+        <div class="gallery-thumb">
+          <img src="assets/img/ontbijtgranen/low_3_2.png" alt="low_3_2" loading="lazy" data-enlarge>
+        </div>
+        <figcaption class="gallery-caption">low_3_2</figcaption>
+      </figure>
+    </section>
+
+    <!-- Group 4 -->
+    <div class="group-title reveal">Set 4</div>
+    <section class="gallery reveal">
+      <figure class="gallery-item" title="low_4_1">
+        <div class="gallery-thumb">
+          <img src="assets/img/ontbijtgranen/low_4_1.png" alt="low_4_1" loading="lazy" data-enlarge>
+        </div>
+        <figcaption class="gallery-caption">low_4_1</figcaption>
+      </figure>
+
+      <figure class="gallery-item" title="low_4_2">
+        <div class="gallery-thumb">
+          <img src="assets/img/ontbijtgranen/low_4_2.png" alt="low_4_2" loading="lazy" data-enlarge>
+        </div>
+        <figcaption class="gallery-caption">low_4_2</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-top py-4">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+      <small>© 2025 FODMAPGuide</small>
+      <a href="#" class="btn btn-outline-secondary btn-sm back-to-top">
+        <i class="bi bi-arrow-up"></i> Naar boven
+      </a>
+    </div>
+  </footer>
+
+  <!-- Image Lightbox Modal -->
+  <div class="modal fade" id="imgModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark">
+        <button type="button" class="btn-close btn-close-white ms-auto mt-2 me-2" data-bs-dismiss="modal" aria-label="Sluiten"></button>
+        <div class="ratio ratio-1x1">
+          <img id="imgModalSrc" src="" alt="" style="object-fit: contain;">
+        </div>
+        <div class="p-2 text-center text-white-50 small" id="imgModalCaption"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Modal -->
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold"><i class="bi bi-chat-dots-fill me-2"></i>Contact</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Sluiten"></button>
+        </div>
+        <form class="needs-validation" novalidate>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="name" class="form-label">Naam</label>
+              <input type="text" class="form-control" id="name" required>
+              <div class="invalid-feedback">Vul je naam in.</div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">E-mail</label>
+              <input type="email" class="form-control" id="email" required>
+              <div class="invalid-feedback">Vul een geldig e-mailadres in.</div>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Bericht</label>
+              <textarea id="message" rows="4" class="form-control" required></textarea>
+              <div class="invalid-feedback">Schrijf een bericht.</div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-secondary" data-bs-dismiss="modal">Sluiten</button>
+            <button class="btn btn-primary lift" type="submit">Versturen</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Lightbox for images (reuses your Bootstrap setup)
+    (() => {
+      const modalEl = document.getElementById('imgModal');
+      const imgEl = document.getElementById('imgModalSrc');
+      const captionEl = document.getElementById('imgModalCaption');
+      const modal = new bootstrap.Modal(modalEl);
+
+      document.querySelectorAll('[data-enlarge]').forEach(img => {
+        img.addEventListener('click', () => {
+          imgEl.src = img.src;
+          imgEl.alt = img.alt || '';
+          captionEl.textContent = img.alt || '';
+          modal.show();
+        });
+      });
+
+      modalEl.addEventListener('hidden.bs.modal', () => {
+        imgEl.src = '';
+        captionEl.textContent = '';
+      });
+    })();
+  </script>
+</body>
+</html>
